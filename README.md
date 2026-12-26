@@ -1,5 +1,22 @@
 # Auto Tap Pro - Professional Auto Clicker for Android
 
+[![Live Demo](https://img.shields.io/badge/Live%20Streaming%20Emulator-Try%20Now-00E676?style=for-the-badge&logo=android)](https://ais-pre-v6rbplduuktjdykqc7prfn-1031204033380.asia-southeast1.run.app)
+[![Android](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?style=for-the-badge&logo=android)](https://developer.android.com)
+[![Kotlin](https://img.shields.io/badge/Language-Kotlin%202.0-7F52FF?style=for-the-badge&logo=kotlin)](https://kotlinlang.org)
+[![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose)](https://developer.android.com/compose)
+
+---
+
+## 🚀 Live App & Direct Download Links
+
+| Resource | Direct Link |
+| :--- | :--- |
+| **🌐 Live Streaming Emulator** | [Run Auto Tap Pro in Browser](https://ais-pre-v6rbplduuktjdykqc7prfn-1031204033380.asia-southeast1.run.app) |
+| **🛠️ Development Environment** | [Open AI Studio Workspace](https://ais-dev-v6rbplduuktjdykqc7prfn-1031204033380.asia-southeast1.run.app) |
+| **📦 Direct Project ZIP & APK** | Export directly via the AI Studio Settings Menu (**Project > Export as ZIP** / **Build APK**) |
+
+---
+
 Auto Tap Pro is a modern, high-performance, professional Android Auto Clicker application built with **Kotlin**, **Jetpack Compose**, and **Clean Architecture (MVVM)**. It automates screen interactions including rapid single-point clicking, sequential multi-target clicking, continuous swipe gestures, long presses, and recorded multi-touch macros.
 
 ---
