@@ -1,0 +1,6 @@
+{
+  "name": "Auto Tap Pro",
+  "description": "Professional Auto Clicker for Android with single/multi-target automation, swipe gestures, macro recorder, floating overlay controls, and customizable themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

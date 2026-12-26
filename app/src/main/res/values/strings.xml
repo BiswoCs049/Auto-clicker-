@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Auto Tap Pro</string>
+    <string name="accessibility_service_label">Auto Tap Pro Automation Service</string>
+    <string name="accessibility_service_description">Used exclusively to automate touch taps, gestures, swipes, and macros configured by the user in Auto Tap Pro. It does not inspect, read, or transmit personal data or screen content.</string>
+</resources>
